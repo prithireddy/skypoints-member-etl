@@ -30,6 +30,7 @@ CREATE OR REPLACE TABLE CORE.MEMBER_CURRENT (
     AS_OF_DATE              DATE,
     DQ_WARNINGS             ARRAY,
     SOURCE_FILE_NAME        VARCHAR       NOT NULL,
+    LAST_RUN_ID             VARCHAR,                  -- run that last changed this row
     UPDATED_TS              TIMESTAMP_NTZ DEFAULT CURRENT_TIMESTAMP()
 )
 CLUSTER BY (COUNTRY_CODE)
